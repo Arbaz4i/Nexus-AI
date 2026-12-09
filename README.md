@@ -1,3 +1,4 @@
+
 # NEXUS AI — local Ollama + Telegram starter
 
 A small, self-hosted personal assistant starter. It runs on your computer, talks to an Ollama model, receives private Telegram messages, and stores conversation history in a local SQLite database.
@@ -118,7 +119,7 @@ Then update `OLLAMA_MODEL` in `.env` or rerun `python -m nexus setup`.
 - `/forget` — delete your saved conversation history
 
 ## Project layout
-
+<img width="600" height="600" alt="l889qBV1iBfQnDVyRltxOIJNo6bCYCEm_50JriRr8cwfJ7-07eRJe4m_-djSuOfNF3IEL_xwV6agXUbVvZAFbvO34TL3oRYo2poY1vZZ9YRjRBxQzgvcxYZv99QvObZd78BSoppy_Qv-S-2aXXxjSKa8cyEhqwlFhGlpe-FwcZQaOj8y9r41XplKbnz4UB4F" src="https://github.com/user-attachments/assets/bceae820-890a-4496-961d-1257800cd9b2" />
 ```text
 nexus-ai/
 ├── nexus/
